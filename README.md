@@ -1,20 +1,15 @@
-# Academic Portfolio Website
+# Portfolio Website
 
-A professional, scholarship-focused portfolio website designed for international scholarship applications, university admissions, and academic networking.
+A professional portfolio website designed for personal branding and skills showcasing.
 
 ## Features
 
-- **Professional Design**: Clean, minimal, academic-friendly design optimized for scholarship committees and admissions officers
+- **Professional Design**: Clean, minimal, academic-friendly design.
 - **Comprehensive Sections**: 
   - Hero section with value proposition
-  - About Me with scholarship-focused narrative
-  - Academic Profile with coursework and achievements
   - Projects & Research with structured presentation
   - Skills & Competencies organized by category
-  - Experience & Leadership showcasing growth
   - Achievements & Certifications
-  - Statement of Purpose summary
-  - Document downloads (CV, transcripts, certificates)
   - Professional contact section
 - **Fully Responsive**: Optimized for all devices and screen sizes
 - **Accessibility**: WCAG-compliant with proper semantic HTML and ARIA labels
@@ -45,17 +40,6 @@ yarn install
 pnpm install
 ```
 
-2. Update your portfolio data:
-   - Edit `data/portfolio.ts` with your personal information, academic background, projects, experience, achievements, and other details
-   - Replace placeholder text with your actual content
-   - Update social media links and contact information
-
-3. Add your documents:
-   - Place your CV as `public/documents/cv.pdf`
-   - Place your transcript as `public/documents/transcript.pdf` (optional)
-   - Add certificates as `public/documents/certificate1.pdf`, etc.
-   - Update the file paths in `data/portfolio.ts` if needed
-
 4. Run the development server:
 ```bash
 npm run dev
@@ -78,7 +62,6 @@ All content is managed through `data/portfolio.ts`. Update this file with your:
 - Skills and competencies
 - Work experience
 - Achievements and certifications
-- Statement of Purpose content
 
 ### Styling
 
@@ -116,15 +99,6 @@ This portfolio can be deployed to:
 3. Vercel will automatically detect Next.js and deploy
 
 ## Content Guidelines
-
-When updating your portfolio content, keep in mind:
-
-1. **Be Specific**: Use concrete examples and measurable outcomes
-2. **Show Impact**: Focus on what you achieved, not just what you did
-3. **Be Professional**: Maintain a formal, confident tone throughout
-4. **Be Honest**: Only include verifiable achievements and experiences
-5. **Be Concise**: Scholarship committees have limited time - be clear and direct
-6. **Align with Goals**: Ensure content aligns with your scholarship application goals
 
 ## Accessibility
 
